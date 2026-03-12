@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PlanillaVentas.Api/PlanillaVentas.Api.csproj" />
+    <Project Path="src/PlanillaVentas.Application/PlanillaVentas.Application.csproj" />
+    <Project Path="src/PlanillaVentas.Domain/PlanillaVentas.Domain.csproj" />
+    <Project Path="src/PlanillaVentas.Infrastructure/PlanillaVentas.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PlanillaVentas.Api.Tests/PlanillaVentas.Api.Tests.csproj" />
+  </Folder>
+</Solution>

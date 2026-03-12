@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="53b2a454-44ef-4d3e-a718-3c05295a5472" name="@varocode 2026-03-12 01:23:19" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-03-12T01:23:19.7237045-04:00" queuing="2026-03-12T01:23:19.7237046-04:00" start="2026-03-12T01:23:18.8562891-04:00" finish="2026-03-12T01:23:19.7345539-04:00" />
+  <TestSettings name="default" id="ecef8500-67b7-464b-bdcc-61a3604a69dc">
+    <Deployment runDeploymentRoot="_varocode_2026-03-12_01_23_19" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="6fb432bd-34a7-413d-86a2-6d0555d36342" testId="a76816b4-aa15-8fdf-4dca-43b203087185" testName="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests.ReportExportProjection_WithSeededDataset_CompletesUnderNominalThreshold" computerName="varocode" duration="00:00:00.0270050" startTime="2026-03-12T01:23:19.5845469-04:00" endTime="2026-03-12T01:23:19.5845469-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6fb432bd-34a7-413d-86a2-6d0555d36342" />
+    <UnitTestResult executionId="da0b0073-06e0-451c-b945-1b20210747da" testId="ec32bc52-99fd-0a2d-8b91-b6ed63cba9ac" testName="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests.DuplicateCheck_WithSeededDataset_CompletesUnderNominalThreshold" computerName="varocode" duration="00:00:00.0511614" startTime="2026-03-12T01:23:19.5579573-04:00" endTime="2026-03-12T01:23:19.5579896-04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="da0b0073-06e0-451c-b945-1b20210747da" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests.DuplicateCheck_WithSeededDataset_CompletesUnderNominalThreshold" storage="/home/varocode/planilla-multiproyectos/backend/tests/planillaventas.api.tests/bin/release/net10.0/planillaventas.api.tests.dll" id="ec32bc52-99fd-0a2d-8b91-b6ed63cba9ac">
+      <Execution id="da0b0073-06e0-451c-b945-1b20210747da" />
+      <TestMethod codeBase="/home/varocode/planilla-multiproyectos/backend/tests/PlanillaVentas.Api.Tests/bin/Release/net10.0/PlanillaVentas.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests" name="DuplicateCheck_WithSeededDataset_CompletesUnderNominalThreshold" />
+    </UnitTest>
+    <UnitTest name="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests.ReportExportProjection_WithSeededDataset_CompletesUnderNominalThreshold" storage="/home/varocode/planilla-multiproyectos/backend/tests/planillaventas.api.tests/bin/release/net10.0/planillaventas.api.tests.dll" id="a76816b4-aa15-8fdf-4dca-43b203087185">
+      <Execution id="6fb432bd-34a7-413d-86a2-6d0555d36342" />
+      <TestMethod codeBase="/home/varocode/planilla-multiproyectos/backend/tests/PlanillaVentas.Api.Tests/bin/Release/net10.0/PlanillaVentas.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="PlanillaVentas.Api.Tests.PerformanceGateFReadinessTests" name="ReportExportProjection_WithSeededDataset_CompletesUnderNominalThreshold" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a76816b4-aa15-8fdf-4dca-43b203087185" executionId="6fb432bd-34a7-413d-86a2-6d0555d36342" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ec32bc52-99fd-0a2d-8b91-b6ed63cba9ac" executionId="da0b0073-06e0-451c-b945-1b20210747da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="2" passed="2" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 10.0.3)
+[xUnit.net 00:00:00.07]   Discovering: PlanillaVentas.Api.Tests
+[xUnit.net 00:00:00.12]   Discovered:  PlanillaVentas.Api.Tests
+[xUnit.net 00:00:00.12]   Starting:    PlanillaVentas.Api.Tests
+[xUnit.net 00:00:00.26]   Finished:    PlanillaVentas.Api.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

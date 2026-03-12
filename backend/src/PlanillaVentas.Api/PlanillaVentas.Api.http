@@ -1,0 +1,6 @@
+@PlanillaVentas.Api_HostAddress = http://localhost:5219
+
+GET {{PlanillaVentas.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+5869810594b8a3dce3c972e12ae38144e4460e4c095cad68f8efcc0ca4ee933e  CHANGELOG.md
+5386533f6a0929cfd5001ce969255c73d4d40abeb7c72e1a265d03e08282bb03  docs/architecture/mvp-gate-f-readiness-checklist.md
+9e71de104416e6583599629db764420306c03782f3760c85a68efa4c445e4da1  docs/operations/mvp-gate-f-operations-handoff.md
+361fbfc8cead380ed4831a218d57d01b72b9762291ea69665db77cb61b4e4a59  backend/tests/PlanillaVentas.Api.Tests/PerformanceGateFReadinessTests.cs

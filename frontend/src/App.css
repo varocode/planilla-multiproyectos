@@ -1,0 +1,59 @@
+.app-shell {
+  width: min(1024px, 100%);
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.hero {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  color: #5f5b4b;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 0;
+  color: #3a3a3a;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.module-grid article {
+  border: 1px solid #d7d1bc;
+  border-radius: 0.75rem;
+  background: #fffdf7;
+  padding: 1rem;
+}
+
+.module-grid h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.module-grid p {
+  margin: 0;
+  color: #484848;
+}
+
+footer {
+  font-size: 0.9rem;
+  color: #5f5b4b;
+}
